@@ -36,12 +36,15 @@ MATLAB provides functions such as findpeaks() that help detect QRS complexes aut
 
 # MATLAB CODE :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 26 PM" src="https://github.com/user-attachments/assets/f6433e7f-176e-4940-a580-a40ffb19e59c" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-18 at 8 31 27 PM" src="https://github.com/user-attachments/assets/07839ba5-6e87-4f75-827a-e3e337131b4a" />
+
+
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-18 at 8 31 27 PM (1)" src="https://github.com/user-attachments/assets/768f9118-eb43-4287-8930-d4a6d587980a" />
 
 
 # OUTPUT GRAPH :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 25 PM (2)" src="https://github.com/user-attachments/assets/2299ae70-7366-4d5d-99ae-6536d373ec19" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-18 at 8 31 26 PM (1)" src="https://github.com/user-attachments/assets/c6a9c924-b0d3-4c18-8b3f-5fb43555f8a0" />
 
 
 # RESULT :
