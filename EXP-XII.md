@@ -36,7 +36,13 @@ MATLAB provides functions such as findpeaks() that help detect QRS complexes aut
 
 # MATLAB CODE :
 
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 26 PM" src="https://github.com/user-attachments/assets/f6433e7f-176e-4940-a580-a40ffb19e59c" />
+
+
 # OUTPUT GRAPH :
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 25 PM (2)" src="https://github.com/user-attachments/assets/2299ae70-7366-4d5d-99ae-6536d373ec19" />
+
 
 # RESULT :
 The ECG signal was analyzed and QRS complexes were successfully detected using MATLAB.
