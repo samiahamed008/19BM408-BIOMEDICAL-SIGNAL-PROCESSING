@@ -68,13 +68,17 @@ Plot magnitude and phase response.
 
 # MATLAB CODE :
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 19 PM" src="https://github.com/user-attachments/assets/ca98f787-8a2b-4300-9ae1-a8f2f23a3992" />
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 19 PM (1)" src="https://github.com/user-attachments/assets/71d7e209-1ddb-4312-9a1f-bf6b800271c6" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 20 PM" src="https://github.com/user-attachments/assets/64637afa-1b70-47bb-b321-eb4b0eacde73" />
+
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 20 PM (1)" src="https://github.com/user-attachments/assets/46a8d771-cd8a-4594-bba3-6a2afada3e0c" />
 
 # OUTPUT GRAPH :
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 19 PM (2)" src="https://github.com/user-attachments/assets/68561821-6cdd-4f38-bd96-9bb6f196d6b3" />
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 19 PM (3)" src="https://github.com/user-attachments/assets/4c5ab954-ac61-4696-ac89-72586ded817b" />
+
 
 # RESULT:
 A digital Chebyshev low pass filter satisfying the given specifications was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
