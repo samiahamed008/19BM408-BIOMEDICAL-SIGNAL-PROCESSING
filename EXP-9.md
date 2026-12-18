@@ -32,15 +32,22 @@ h(n)=h_d (n)⋅w(n)
 
 # MATLAB CODE :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 22 PM" src="https://github.com/user-attachments/assets/88d6f8ef-52c4-45e2-845d-36bc7af40e90" />
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 23 PM" src="https://github.com/user-attachments/assets/2c062b71-dc7a-4e8b-b9a3-96e600d020a6" />
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 23 PM (1)" src="https://github.com/user-attachments/assets/59c94b34-c7a8-4add-a569-bdfbe7d94f84" />
+
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 24 PM" src="https://github.com/user-attachments/assets/b063ff8f-23b1-4923-b20d-3d5f4ef08845" />
+
+
 
 # OUTPUT GRAPH :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 22 PM (1)" src="https://github.com/user-attachments/assets/ab2dc89f-59fd-4808-a1be-d1340a747b8e" />
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 22 PM (2)" src="https://github.com/user-attachments/assets/a6643348-907a-4469-9754-b16e9cf33dfb" />
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 23 PM (2)" src="https://github.com/user-attachments/assets/f6a6292a-4ae3-4a35-921e-01c4e1d0b301" />
+
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 23 PM (3)" src="https://github.com/user-attachments/assets/64a29e56-e75b-4d09-9b32-c3d19193f5e3" />
+
 
 # RESULT :
 The FIR filter was designed using Hanning window.
