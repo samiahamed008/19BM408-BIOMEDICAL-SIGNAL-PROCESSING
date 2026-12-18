@@ -28,14 +28,14 @@ Spectral analysis helps in identifying EEG rhythms such as alpha and beta waves,
 
 # MATLAB CODE :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 25 PM" src="https://github.com/user-attachments/assets/37f0e867-5df2-451d-b897-ff3629c4e5e9" />
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 25 PM (1)" src="https://github.com/user-attachments/assets/0d28135b-b365-48c3-94e8-9a0f08102166" />
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 26 PM" src="https://github.com/user-attachments/assets/032c5411-8dae-45a9-81e0-6e0b703b4775" />
 
 
 # OUTPUT GRAPH :
 
-<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 24 PM (1)" src="https://github.com/user-attachments/assets/6fb71f08-9ecb-4796-8a25-c853593a1ec4" />
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 25 PM (2)" src="https://github.com/user-attachments/assets/a026574b-752e-451b-bac0-f48e743ac1d2" />
 
 
 # RESULT :
