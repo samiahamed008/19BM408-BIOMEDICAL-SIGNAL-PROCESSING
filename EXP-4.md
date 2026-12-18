@@ -52,16 +52,19 @@ Twiddle factors are applied after subtraction
 
 # MATLAB CODE :
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 17 PM" src="https://github.com/user-attachments/assets/49e8de2a-c3ab-4cf0-b6fb-b30425a5b50d" />
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 17 PM (1)" src="https://github.com/user-attachments/assets/fd156d44-2c00-4bcb-bf11-349e46c05071" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 18 PM" src="https://github.com/user-attachments/assets/e840a466-6bbc-437d-9570-74900db3525b" />
 
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 18 PM (1)" src="https://github.com/user-attachments/assets/f7f90217-ac86-44b0-8ba9-87a7017a3a13" />
 
 # OUTPUT GRAPH :
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 16 PM (1)" src="https://github.com/user-attachments/assets/6ae5ff14-6331-420a-9084-77142696b8e7" />
 
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 16 PM (2)" src="https://github.com/user-attachments/assets/ae701657-38a7-481c-99f8-891ec730db97" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 17 PM (2)" src="https://github.com/user-attachments/assets/7684fe04-719f-47f3-aef0-b94ec6a6219e" />
+
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-18 at 8 31 18 PM (2)" src="https://github.com/user-attachments/assets/373a6e00-9809-435e-a2fd-2c981860de3a" />
 
 
 # RESULT :
