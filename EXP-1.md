@@ -45,6 +45,9 @@ x(n)=a^n sin⁡(ωn)
 
 # MATLAB CODE:
 
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-18 at 8 31 08 PM" src="https://github.com/user-attachments/assets/3bd7f6c4-3723-485a-8ce6-5807fdfdb655" />
+
+
 
 # OUTPUT GRAPH:
 
